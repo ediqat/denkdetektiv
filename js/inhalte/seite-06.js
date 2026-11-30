@@ -47,7 +47,7 @@ export default {
       punkte: [
         '**Schnell-Check zwischendurch:** Verstehe ich das wirklich, oder lese ich nur? Könnte ich es ohne Hilfe erklären?',
         '**Nicht blind weitermachen:** Wenn du hängst, halte an und finde heraus, _wo_ genau es hakt.',
-        '**Ablenkung wegräumen:** Handy in einen anderen Raum, Lernblock mit Pause (z. B. 25 Minuten + 5 Minuten).',
+        '**Ablenkung wegräumen:** Handy in einen anderen Raum, Lernblock mit Pause (z. B. 20 Minuten lernen, dann 5 Minuten Pause).',
       ],
     },
 

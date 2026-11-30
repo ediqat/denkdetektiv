@@ -149,7 +149,7 @@ Wie lernst du für Tests meistens? Nochmal lesen / Mich abfragen (lassen) / Am A
 
 **Einstieg (Sprechtext)**
 
-> Jede gute Detektivin hat einen Werkzeugkoffer. Beim Lernen gibt es drei große Werkzeug-Fächer: Ordnen, Verknüpfen und Abrufen. Wer weiß, welches Werkzeug wofür gut ist, muss nicht wild herumprobieren.
+> Jede gute Detektivin hat einen Werkzeugkasten. Beim Lernen gibt es drei große Werkzeug-Fächer: Ordnen, Verknüpfen und Abrufen. Wer weiß, welches Werkzeug wofür gut ist, muss nicht wild herumprobieren.
 
 **Fallakte**
 
@@ -266,7 +266,7 @@ Welches W vergisst du bei deinen Zielen am häufigsten? **Wa**s genau? / **Wi**e
 
 - **Schnell-Check zwischendurch:** Verstehe ich das wirklich, oder lese ich nur? Könnte ich es ohne Hilfe erklären?
 - **Nicht blind weitermachen:** Wenn du hängst, halte an und finde heraus, *wo* genau es hakt.
-- **Ablenkung wegräumen:** Handy in einen anderen Raum, Lernblock mit Pause (z. B. 25 Minuten + 5 Minuten).
+- **Ablenkung wegräumen:** Handy in einen anderen Raum, Lernblock mit Pause (z. B. 20 Minuten lernen, dann 5 Minuten Pause).
 
 **Übung: Was tust du?** (Multiple Choice mit Begründung)
 
@@ -484,7 +484,7 @@ Jede Spur wird einem Begriff zugeordnet (Planen, Werkzeug, Copilot-Check, Konzen
 
 **Schritt 3: Fall lösen** (Wochenplan aus Karten, **Pflicht**)
 
-Felder Montag bis Donnerstag und „Jeden Tag“. Karten hineinlegen und den Bereich ankreuzen (Planen, Werkzeug, Copilot-Check, Konzentration, Schlaf & Pausen). Jede Karte passt nur in bestimmte Felder, z. B. Ziel aufschreiben und Stoff aufteilen nur am Montag, Handy weg, Pausen und früh schlafen nur bei „Jeden Tag“. Drei Karten sind Leos alte Fehler. Fertig, wenn alle fünf Felder belegt sind, Tag und Bereich stimmen, kein Fehler im Plan liegt und mindestens vier Bereiche vorkommen. Karten in `js/inhalte/seite-10.js`.
+Felder Montag bis Donnerstag (Schularbeit am Freitag). Karten hineinlegen und den Bereich ankreuzen (Planen, Werkzeug, Copilot-Check, Konzentration, Schlaf & Pausen). Manche Karten gehören an einen bestimmten Tag: Ziel aufschreiben, Stoff aufteilen und Übersicht zeichnen an den Montag, „Was gestern dran war wiederholen“ ab Dienstag, Abschluss-Check (gemischte Aufgaben ohne Lösungen) und früh schlafen an den Donnerstag. Die übrigen Karten (ohne Lösungsheft rechnen, markieren, Fehler vergleichen, Handy weg, Pausen) passen an jeden Tag. Drei Karten sind Leos alte Fehler. Fertig, wenn alle vier Tage belegt sind, Tag und Bereich stimmen, kein Fehler im Plan liegt und mindestens vier Bereiche vorkommen. Karten in `js/inhalte/seite-10.js`.
 
 **Bonus-Frage** (freiwillig)
 

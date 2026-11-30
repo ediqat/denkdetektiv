@@ -6,9 +6,10 @@
 
   Daten: {
     tage: ['Montag', …],
-    taeglich: 'Jeden Tag',               // Feld für alles, was immer hilft
+    taeglich: 'Jeden Tag',               // freiwillig: zusätzliches Feld für alles, was immer hilft
     bereiche: [{ id, name, erklaerung }],
     karten: [{ id, text, tage: [erlaubte Felder], tagTipp, bereich: ['id', …], tipp }  oder  { id, text, fehler: 'Erklärung' }],
+    Ohne „tage“ passt eine Karte an jeden Tag.
     mindestensBereiche, …Texte
   }
   Gespeichert: { plan: { <Karten-id>: { tag, bereich } }, reihenfolge, erledigt }
@@ -27,8 +28,12 @@ export function render(ziel, b, ctx) {
     ctx.speichern({ reihenfolge });
   }
   let gewaehlt = null;
-  const felder = [...b.tage, b.taeglich];
-  const tagPasst = (id) => karte(id).tage?.includes(plan[id].tag);
+  const felder = b.taeglich ? [...b.tage, b.taeglich] : [...b.tage];
+  const tagPasst = (id) => !karte(id).tage || karte(id).tage.includes(plan[id].tag);
+  // Karten aus älteren Fassungen (z. B. im früheren Feld „Jeden Tag“) zurück auf den Stapel legen
+  const vorher = Object.keys(plan).length;
+  for (const id of Object.keys(plan)) if (!karte(id) || !felder.includes(plan[id].tag)) delete plan[id];
+  if (Object.keys(plan).length !== vorher) ctx.speichern({ plan });
   const ort = h('div');
   const ansage = h('div', { class: 'nur-sr', 'aria-live': 'polite' });
   const rueck = h('div', { class: 'rueckmeldung', 'aria-live': 'polite' });

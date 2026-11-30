@@ -15,7 +15,7 @@ export default {
   bloecke: [
     {
       typ: 'einstieg',
-      text: 'Jede gute Detektivin hat einen Werkzeugkoffer. Beim Lernen gibt es drei große Werkzeug-Fächer: Ordnen, Verknüpfen und Abrufen. Wer weiß, welches Werkzeug wofür gut ist, muss nicht wild herumprobieren.',
+      text: 'Jede gute Detektivin hat einen Werkzeugkasten. Beim Lernen gibt es drei große Werkzeug-Fächer: Ordnen, Verknüpfen und Abrufen. Wer weiß, welches Werkzeug wofür gut ist, muss nicht wild herumprobieren.',
     },
 
     {
