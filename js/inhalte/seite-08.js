@@ -16,7 +16,7 @@ export default {
   bloecke: [
     {
       typ: 'einstieg',
-      text: 'Manchmal hat man einfach keine Lust. Das ist ganz normal! Aber Motivation ist nicht wie das Wetter, bei dem man nur abwarten kann, ob die Sonne kommt. Du kannst selbst etwas dafür tun: mit Neugier, mit kleinen Erfolgen und mit einem Grund, warum einem etwas wichtig ist.',
+      text: 'Manchmal hat man einfach keine Lust. Das ist ganz normal! Aber Motivation ist nicht wie das Wetter, bei dem man nur abwarten kann, ob die Sonne kommt. Du kannst selbst etwas dafür tun: mit Neugier, mit kleinen Erfolgen und mit einem Grund, warum dir etwas wichtig ist.',
     },
 
     {

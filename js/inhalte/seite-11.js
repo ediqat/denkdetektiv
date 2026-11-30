@@ -76,7 +76,7 @@ export default {
         ],
       },
       nachher: [
-        'War beim Projekt ein Termin angegeben (Wann?) und ist er vorbei, lautet die Rückfrage stattdessen: „Dein Ziel war ‚bis Freitag‘. Wie ist es gelaufen?“ Die Rückfrage lässt sich mit einem Tipp wegklicken und taucht pro Projekt höchstens einmal pro Öffnen auf.',
+        'War beim Projekt ein Termin angegeben (Bis wann?) und ist er vorbei, lautet die Rückfrage stattdessen: „Dein Ziel war ‚bis Freitag‘. Wie ist es gelaufen?“ Die Rückfrage lässt sich mit einem Tipp wegklicken und taucht pro Projekt höchstens einmal pro Öffnen auf.',
       ],
     },
 
@@ -92,7 +92,7 @@ export default {
 
     {
       typ: 'meta',
-      text: '**Ab jetzt selbstständig.** Ab jetzt bist du dran. Ich bin da, wenn du mich brauchst.',
+      text: '**Ab jetzt selbstständig.** Du bist dran. Ich bin da, wenn du mich brauchst.',
       knopf: { text: '📓 Zum Logbuch', ziel: '#/logbuch' },
     },
   ],

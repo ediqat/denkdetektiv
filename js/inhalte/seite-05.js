@@ -25,15 +25,15 @@ export default {
       tabelle: {
         kopf: ['W-Frage', 'Antwort im Beispiel'],
         zeilen: [
-          ['**Was?**', 'die Vokabeln von Unit 3'],
-          ['**Wie viel?**', 'die ersten 20'],
-          ['**Wann?**', 'bis Freitag'],
+          ['**Was** genau?', 'die Vokabeln von Unit 3'],
+          ['**Wie viel** davon?', 'die ersten 20'],
+          ['Bis **wann**?', 'bis Freitag'],
           ['**Woran** merke ich, dass ich fertig bin?', 'Ich kann alle 20 auswendig, auch von Deutsch auf Englisch.'],
         ],
       },
       lupen: ['Wa', 'Wi', 'Wa', 'Wo'],
       absaetze: [
-        'Merkwort: **WaWi-WaWo** steht für **Wa**s? **Wi**e viel? **Wa**nn? **Wo**ran?',
+        'Merkwort: **WaWi-WaWo** steht für **Wa**s genau? **Wi**e viel davon? Bis **wa**nn? **Wo**ran merke ich, dass ich fertig bin?',
         'Das fertige Profi-Ziel: **„Bis Freitag kann ich die ersten 20 Vokabeln von Unit 3 auswendig, auch von Deutsch auf Englisch.“**',
         'Ist ein Ziel zu groß, teile es auf: Statt „die ganze Schularbeit am Donnerstag“ lieber „heute die Bruchrechnungen, morgen die Textaufgaben“. Viermal 20 Minuten bringen meist mehr als drei Stunden am Abend davor.',
       ],
@@ -49,10 +49,10 @@ export default {
         format: 'mehrfach',
         frage: 'Tipp alle W an, die Leo vergessen hat:', // ENTWURF
         optionen: [
-          { text: 'Was?', richtig: true },
-          { text: 'Wie viel?', richtig: true },
-          { text: 'Wann?' },
-          { text: 'Woran?', richtig: true },
+          { text: 'Was genau?', richtig: true },
+          { text: 'Wie viel davon?', richtig: true },
+          { text: 'Bis wann?' },
+          { text: 'Woran merke ich, dass ich fertig bin?', richtig: true },
         ],
         pruefenKnopf: 'Auflösen',
         // Auflösung laut Inhalten: Was? Wie viel? Woran? (Erklärung ENTWURF)
@@ -85,12 +85,12 @@ export default {
         {
           text: '„Bis Freitag lerne ich die ersten 20 Vokabeln von Unit 3.“',
           richtig: 'noch',
-          loesung: 'Noch nicht: Es fehlt nur **Woran?** „Lernen“ sagt nicht, wann du fertig bist. Besser: „… kann ich sie auswendig, auch von Deutsch auf Englisch.“',
+          loesung: 'Noch nicht: Es fehlt nur **Woran?** „Lernen“ sagt nicht, woran du merkst, dass du fertig bist. Besser: „… kann ich sie auswendig, auch von Deutsch auf Englisch.“',
         },
         {
           text: '„Bis Mittwoch übe ich Bruchrechnungen.“',
           richtig: 'noch',
-          loesung: 'Noch nicht: Es fehlen **Wie viel?** und **Woran?** Wie viele Rechnungen, und wann kannst du es gut genug?',
+          loesung: 'Noch nicht: Es fehlen **Wie viel?** und **Woran?** Wie viele Rechnungen, und woran merkst du, dass du es gut genug kannst?',
         },
         {
           text: '„Ich kann die Hauptstädte aller 9 Bundesländer auswendig.“',
@@ -112,15 +112,15 @@ export default {
       titel: 'Ziel-Check',
       auftrag: 'Schreib ein eigenes Ziel in die vier Felder. Die Häkchen leuchten auf, sobald ein Feld ausgefüllt ist.', // ENTWURF
       felder: {
-        was: { frage: 'Was?', kurz: 'Was?', beispiel: 'z. B. die Vokabeln von Unit 3' },
-        wieViel: { frage: 'Wie viel?', kurz: 'Wie viel?', beispiel: 'z. B. die ersten 20' },
-        wann: { frage: 'Wann?', kurz: 'Wann?', beispiel: 'z. B. bis Freitag' },
-        woran: { frage: 'Woran merke ich, dass ich es geschafft habe?', kurz: 'Woran?', beispiel: 'z. B. Ich kann alle in beide Richtungen.' },
+        was: { frage: 'Was genau?', kurz: 'Was?', beispiel: 'z. B. die Vokabeln von Unit 3' },
+        wieViel: { frage: 'Wie viel davon?', kurz: 'Wie viel?', beispiel: 'z. B. die ersten 20' },
+        wann: { frage: 'Bis wann?', kurz: 'Wann?', beispiel: 'z. B. bis Freitag' },
+        woran: { frage: 'Woran merke ich, dass ich fertig bin?', kurz: 'Woran?', beispiel: 'z. B. Ich kann alle in beide Richtungen.' },
       },
       nachfrage: 'Schaffst du das wirklich?',
       nachfrageJa: 'Ja',
       nachfrageKleiner: 'Lieber kleiner machen',
-      kleinerText: 'Dann ändere „Wie viel?“ so, dass du es sicher schaffst.', // ENTWURF
+      kleinerText: 'Dann ändere „Wie viel davon?“ so, dass du es sicher schaffst.', // ENTWURF
       knopf: 'Ziel speichern', // ENTWURF
       ergebnisTitel: 'Mein Profi-Ziel', // ENTWURF
       fertigText: 'Notiert! Auf Seite 11 kannst du daraus dein erstes Projekt machen.', // ENTWURF
@@ -138,7 +138,7 @@ export default {
       notizImpuls: 'Welches Ziel nimmst du dir als Nächstes vor?',
       notizVorschlaege: ['Mein nächstes Ziel ist …', 'Fertig bin ich, wenn …', 'Mein erster Schritt ist …'],
       frage: 'Welches W vergisst du bei deinen Zielen am häufigsten?',
-      optionen: ['**Wa**s genau?', '**Wi**e viel?', '**Wa**nn?', '**Wo**ran merke ich’s?'],
+      optionen: ['**Wa**s genau?', '**Wi**e viel davon?', 'Bis **wa**nn?', '**Wo**ran merke ich, dass ich fertig bin?'],
     },
   ],
 };

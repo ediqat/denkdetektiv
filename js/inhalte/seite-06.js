@@ -86,7 +86,7 @@ export default {
 
     {
       typ: 'neugierige',
-      text: 'Wenn ein Text beim zweiten Lesen vertraut wird, glauben wir, ihn zu können. Forschende nennen das „Illusion des Wissens“. Der Copilot-Test dagegen: Buch zu und erklären.',
+      text: 'Wenn ein Text beim zweiten Lesen vertraut wirkt, glauben wir, ihn zu können. Forschende nennen das „Illusion des Wissens“. Der Copilot-Test dagegen: Buch zu und erklären.',
     },
 
     {

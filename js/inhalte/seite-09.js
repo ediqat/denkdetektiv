@@ -26,7 +26,7 @@ export default {
         { name: 'Planen', text: 'Ziel + Werkzeug' },
         { name: 'Lernen', text: 'ordnen, verknüpfen, abrufen' },
         { name: 'Copilot-Check', text: 'Bin ich auf einem guten Weg?' },
-        { name: 'Rückblick', text: 'was ändere ich?' },
+        { name: 'Rückblick', text: 'Was ändere ich?' },
       ],
       text: 'Nach dem Rückblick geht es wieder zurück zum Planen.', // ENTWURF
     },

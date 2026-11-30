@@ -7,7 +7,7 @@
   Neue Dateien zusätzlich in die Liste DATEIEN eintragen.
 */
 
-const VERSION = 11;
+const VERSION = 12;
 const CACHE = `denkdetektiv-v${VERSION}`;
 
 const DATEIEN = [

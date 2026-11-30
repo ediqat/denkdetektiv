@@ -33,7 +33,7 @@ export default {
         '**Währenddessen beobachten:** Verstehe ich das wirklich? Muss ich etwas ändern?',
         '**Danach zurückblicken:** Was hat geholfen? Was mache ich anders?',
       ],
-      schluessel: '**Schlüsselsatz:** Wer sein Lernen beobachtet und steuert, lernt meist leichter. Nicht, weil er klüger ist, sondern weil er bessere Werkzeuge nutzt.',
+      schluessel: '**Schlüsselsatz:** Wer sein Lernen beobachtet und steuert, lernt meist leichter. Das liegt nicht an mehr Klugheit, sondern an besseren Werkzeugen.',
     },
 
     {
