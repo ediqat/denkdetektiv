@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Denkdetektiv – Denken über dein Denken</title>
+  <meta name="description" content="Ein Lernpfad zur Metakognition für 10- bis 14-Jährige. Alle Eingaben bleiben auf diesem Gerät.">
+  <meta name="theme-color" content="#1f2d4a">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="img/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="img/icon-192.png">
+  <link rel="stylesheet" href="css/app.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <a class="sprunglink" href="#inhalt">Zum Inhalt springen</a>
+
+  <header class="kopfleiste">
+    <div class="kopfleiste-innen">
+      <a class="marke" href="#/" aria-label="Denkdetektiv – zur Akten-Übersicht">
+        <img src="img/icon.svg" alt="" width="32" height="32">
+        <span>Denkdetektiv</span>
+      </a>
+      <nav class="kopf-nav" aria-label="Hauptmenü">
+        <a class="kopf-knopf" href="#/" id="kopf-fortschritt" aria-label="Akten-Übersicht">
+          <span aria-hidden="true">📁</span> <span class="kopf-zahl">0/12</span>
+        </a>
+        <a class="kopf-knopf" href="#/logbuch" id="kopf-logbuch" aria-label="Projekt-Logbuch" hidden>
+          <span aria-hidden="true">📓</span> <span class="nur-breit">Logbuch</span>
+        </a>
+        <a class="kopf-knopf" href="#/sicherung" aria-label="Speichern und Sichern">
+          <span aria-hidden="true">💾</span> <span class="nur-breit">Sichern</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="inhalt" tabindex="-1">
+    <noscript>
+      <p class="hinweis">Diese App braucht JavaScript. Bitte schalte es im Browser ein.</p>
+    </noscript>
+  </main>
+
+  <div id="meldungen" class="meldungen" aria-live="polite"></div>
+  <script>
+    // Direkt aus dem Ordner geöffnet? Dann lädt der Browser die App nicht. Hier steht, was zu tun ist.
+    if (location.protocol === 'file:') {
+      document.getElementById('inhalt').innerHTML =
+        '<h1>So startest du den Denkdetektiv</h1>' +
+        '<p class="hinweis">Mit einem Doppelklick auf <strong>index.html</strong> kann der Browser die App nicht laden. ' +
+        'Schließ dieses Fenster und starte sie mit der Datei <strong>„Denkdetektiv starten“</strong>, ' +
+        'die neben dem App-Ordner liegt, oder öffne sie über ihre Web-Adresse.</p>';
+    }
+  </script>
+</body>
+</html>

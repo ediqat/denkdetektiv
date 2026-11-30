@@ -1,0 +1,17 @@
+{
+  "name": "Denkdetektiv – Denken über dein Denken",
+  "short_name": "Denkdetektiv",
+  "description": "Ein Lernpfad zur Metakognition für 10- bis 14-Jährige. Alle Eingaben bleiben auf diesem Gerät.",
+  "lang": "de-AT",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fbf8f1",
+  "theme_color": "#1f2d4a",
+  "icons": [
+    { "src": "img/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "img/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "img/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "img/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

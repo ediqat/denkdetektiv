@@ -1,0 +1,5 @@
+Hier kommen die Vorlese-Aufnahmen hinein:
+
+  seite-01.mp3, seite-02.mp3, … seite-12.mp3
+
+Fehlt eine Datei, blendet die App den Vorlese-Knopf auf dieser Seite einfach aus.

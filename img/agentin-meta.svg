@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+<title>Agentin Meta</title>
+<defs><clipPath id="k"><circle cx="60" cy="60" r="60"/></clipPath></defs>
+<circle cx="60" cy="60" r="60" fill="#dfe8f7"/>
+<g clip-path="url(#k)">
+<path d="M28 74 C26 56 34 40 60 40 C86 40 94 56 92 74 L88 86 L32 86 Z" fill="#3b2a24"/>
+<path d="M14 124 C16 98 36 88 60 88 C84 88 104 98 106 124 Z" fill="#c9a66b"/>
+<path d="M60 88 L46 90 L56 112 Z M60 88 L74 90 L64 112 Z" fill="#a9854d"/>
+<path d="M52 88 L60 104 L68 88 Z" fill="#fff"/>
+<rect x="53" y="74" width="14" height="16" rx="5" fill="#c98b66"/>
+<ellipse cx="60" cy="60" rx="21" ry="23" fill="#d9a07c"/>
+<path d="M39 58 C40 44 50 38 62 39 C74 40 81 47 81 57 C74 51 62 49 52 51 C46 52 42 55 39 58 Z" fill="#3b2a24"/>
+<path d="M30 39 C30 33 44 30 60 30 C76 30 90 33 90 39 C90 43 76 44 60 44 C44 44 30 43 30 39 Z" fill="#1f2d4a"/>
+<path d="M41 37 C41 22 49 15 60 15 C71 15 79 22 79 37 Z" fill="#1f2d4a"/>
+<path d="M52 18 C56 22 64 22 68 18" stroke="#2e4370" stroke-width="2" fill="none"/>
+<rect x="41" y="30" width="38" height="6" fill="#e0a526"/>
+<circle cx="51.5" cy="61" r="7.5" fill="#fff" fill-opacity=".35" stroke="#1f2d4a" stroke-width="2.5"/>
+<circle cx="68.5" cy="61" r="7.5" fill="#fff" fill-opacity=".35" stroke="#1f2d4a" stroke-width="2.5"/>
+<path d="M59 61 L61 61" stroke="#1f2d4a" stroke-width="2.5"/>
+<circle cx="52" cy="62" r="2.2" fill="#1c2333"/>
+<circle cx="68" cy="62" r="2.2" fill="#1c2333"/>
+<circle cx="45" cy="71" r="3.5" fill="#e88a7a" fill-opacity=".45"/>
+<circle cx="75" cy="71" r="3.5" fill="#e88a7a" fill-opacity=".45"/>
+<path d="M53 73 Q60 79 67 73" stroke="#7a3b2e" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+</g></svg>
