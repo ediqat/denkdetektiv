@@ -114,11 +114,11 @@ export default {
       beispiele: [
         { bereich: 'Geografie', text: '„**N**ie **o**hne **S**eife **w**aschen“: Norden, Osten, Süden, Westen im Uhrzeigersinn.' },
         { bereich: 'Geschichte', text: '„**333** – bei Issos Keilerei“: 333 v. Chr. war die Schlacht bei Issos.' },
-        { bereich: 'Deutsch', text: '„Wer **nämlich** mit h schreibt, ist dämlich.“' },
+        { bereich: 'Deutsch', text: '„**Nämlich** kommt von **Name** – und Name schreibt man ohne h.“' },
         { bereich: 'Englisch', text: '„**He, she, it** – das s muss mit.“' },
         { bereich: 'Musik', text: '„**E**s **g**eht **h**urtig **d**urch **F**leiß“: die Noten auf den Linien im Violinschlüssel (E, G, H, D, F).' },
         { bereich: 'Weltall', text: '„**M**ein **V**ater **e**rklärt **m**ir **j**eden **S**onntag **u**nseren **N**achthimmel“: Merkur, Venus, Erde, Mars, Jupiter, Saturn, Uranus, Neptun.' },
-        { bereich: 'Mathe', text: '„Aus Differenzen und Summen kürzen nur die Dummen.“' },
+        { bereich: 'Mathe', text: '„Bei **Summen** und **Differenzen** hat das Kürzen seine Grenzen.“ Kürzen darfst du nur, wenn Zähler und Nenner Produkte sind.' },
       ],
       eingabeTitel: 'Jetzt du: Nimm etwas, das du gerade lernst, und bau dafür eine Eselsbrücke, ein verrücktes Bild oder einen Merksatz. Je schräger, desto besser!',
       platzhalter: 'Meine Eselsbrücke …',
